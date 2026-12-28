@@ -1,0 +1,36 @@
+*{margin:0px;}
+
+#app-box{
+    display: grid;
+    grid-template-rows:10vh 5vh 80vh 5vh;
+    width: 50vw;
+    margin:auto;
+}
+#app-box header{
+    text-align: center;
+}
+#app-box nav{
+    text-align: center;
+}
+
+#app-box main .lbl{
+    
+    color:blue;
+    font-weight: bold;
+    margin-left: 5%
+}
+#app-box main input, #prity{
+    width:90%;
+    margin-left:5%;
+}
+#app-box main #lst{
+    width: 80%;
+    margin-left:10%;
+    background-color:#eeeeee;
+}
+#app-box main #lst table,th,td{
+    border:1px solid black;
+}
+#app-box main #lst table{
+    width:100%;
+}
