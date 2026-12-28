@@ -11,18 +11,78 @@
 
     </head>
     <body>
-        <div> 
+        <div id="app-box"> 
          <header>
             <h1>My Daily Tasks</h1>
          </header>
          <nav>
-
+                <button>All Task</button>
+                <button>Active</button>
+                <button>Completed</button>
          </nav>
          <main>
+                <label class="lbl">Task Title:</label><br>
+                <input type="text" placeholder="Enter Task Name..."><br>
+                <label class="lbl">Due Date:</label><br>
+                <input type="date"><br>
+                <label class="lbl">Priority:</label><br>
+                <select id="prity">
+                    <option value="low">Low</option>
+                    <option value="med">Medium</option>
+                    <option value="high">High</option>
+                </select><br>
+                <button>Add Task</button>
 
+<!--list-->
+                <div id="lst">
+                    <table>
+                        <tr>
+                            <th>Status</th>
+                            <th>Task Title</th>
+                            <th>Priority</th>
+                            <th>Due Date</th>
+                            <th>Edit/Delete</th>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" class="chk"></td>
+                            <td>Morning Walk</td>
+                            <td>High</td>
+                            <td>2026-12-28</td>
+                            <td>Edit/Delete</td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" class="chk"></td>
+                            <td>Office</td>
+                            <td>High</td>
+                            <td>2026-12-28</td>
+                            <td>Edit/Delete</td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" class="chk"></td>
+                            <td>Lunch</td>
+                            <td>Medium</td>
+                            <td>2026-12-28</td>
+                            <td>Edit/Delete</td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" class="chk"></td>
+                            <td>Employee's Meeting</td>
+                            <td>Low</td>
+                            <td>2026-12-28</td>
+                            <td>Edit/Delete</td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" class="chk"></td>
+                            <td>Visiting Excise Office</td>
+                            <td>Medium</td>
+                            <td>2026-12-28</td>
+                            <td>Edit/Delete</td>
+                        </tr>
+                    </table>
+                </div>
          </main>
          <footer>
-
+                <p>Exercise Number 1 of DigiSkill MERN Stack Develpment Course</p>
          </footer>
         </div>
     </body>
