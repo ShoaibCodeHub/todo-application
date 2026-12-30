@@ -1,36 +1,91 @@
 *{margin:0px;}
 
+body{
+    background-color:rgb(150,150,150);
+}
 #app-box{
     display: grid;
     grid-template-rows:10vh 5vh 80vh 5vh;
-    width: 50vw;
+    width: clamp(300px, 100%, 650px);
     margin:auto;
+    background-color: rgb(255,255,255);
+    overflow: auto;
 }
 #app-box header{
-    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255,150,0);
+}
+#app-box header h1{
+    font-size: clamp(1.5rem, 1.5+1.5vw, 2rem);
 }
 #app-box nav{
-    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255,225,0);
+}
+#app-box nav button{
+    margin-left: 5px;
+    width: 100px;
+    font-size: clamp(0.5rem, 0.5 + 0.5vw, 1rem);
+}
+
+#app-box main{
+    padding-top: 50px;
 }
 
 #app-box main .lbl{
-    
-    color:blue;
+    color:rgb(0,0.0);
     font-weight: bold;
-    margin-left: 5%
 }
-#app-box main input, #prity{
+#app-box main input, #prity, .lbl{
     width:90%;
+    height: auto;
     margin-left:5%;
+    margin-bottom: 2%;
+     font-size: clamp(1rem, 1.5rem + 1.5vw, 2rem);
 }
 #app-box main #lst{
-    width: 80%;
-    margin-left:10%;
+    width: 90%;
+    margin-left:5%;
     background-color:#eeeeee;
 }
+
+#app-box main button{
+    width: 50%;
+    margin: 2% 24.5% 5% 24.5%;
+    height: auto;
+    font-size: clamp(1rem, 1.5rem, 2rem);
+}
+
 #app-box main #lst table,th,td{
     border:1px solid black;
+
+}
+
+#app-box main td[value = "High"]{
+    background-color: red;
 }
 #app-box main #lst table{
     width:100%;
+}
+#app-box footer{
+    background-color: rgb(0,0,0);
+    color: rgb(255,255,255);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-size:clamp(0.5rem, 0.5 + 0.5vw, 1rem);
+    width:100%;
+position:fixed;
+bottom: 0px;
+width:clamp(300px, 100%, 650px);
+}
+#app-box footer p{
+    text-align:center;
 }
